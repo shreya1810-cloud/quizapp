@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/quizapp/static/css/main.a3fea8f7.css",
+    "main.js": "/quizapp/static/js/main.0fc74ffa.js",
+    "index.html": "/quizapp/index.html",
+    "main.a3fea8f7.css.map": "/quizapp/static/css/main.a3fea8f7.css.map",
+    "main.0fc74ffa.js.map": "/quizapp/static/js/main.0fc74ffa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a3fea8f7.css",
+    "static/js/main.0fc74ffa.js"
+  ]
+}
